@@ -413,9 +413,9 @@ process deepsomaticTumorOnly {
     def outDir = "deepsomatic_out"
 
     container DEEPSOMATIC_DOCKER
-    cpus 56
+    cpus 24
     memory '240 G'
-    time '48.h'
+    time '24.h'
     clusterOptions '--exclusive'
 
     input:

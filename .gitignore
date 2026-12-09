@@ -7,3 +7,10 @@ __pycache__
 *.egg-info
 build
 dist
+
+# nextflow run artifacts
+.nextflow/
+.nextflow.log*
+.nextflow.pid
+work/
+lumos_out/
