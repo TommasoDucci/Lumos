@@ -50,7 +50,7 @@ process fastaIndex {
 }
     
 process callClair3 {
-    container 'docker://hkubal/clair3:v1.0.11'
+    container 'docker://hkubal/clair3:v2.0.1'
     cpus 28
     memory '128 G'
     time '24.h'
